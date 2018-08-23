@@ -1,7 +1,7 @@
-><table class="template">
+<table class="template">
   <tr>
     <td>Project Name</td>
-    <td colspan="3">HSBowl</td>
+    <td colspan="3">HSBowl (hereinafter "Project")</td>
   </tr>
   <tr>
     <td>Project Sponsor</td>
@@ -21,7 +21,7 @@
 
 It is important that project stakeholders understand the purpose and justification of a project. Projects are conceived to support various business goals and objectives and these must be communicated to ensure understanding of how the project will improve business. This also helps stakeholders understand the investments being made and how this translates into better business performance.
 
->The PMD Project has been approved to plan, design, build, and implement a new tracking tool for Acme Consulting professionals to manage all current and future programs in its portfolio. The purpose of this project is to centralize Acme’s programs onto one common management platform in order to improve management, resource allocation, and prioritization of its various programs. As a small company, Acme Consulting has historically been challenged with limited resources for managing its various client programs. As a result, some programs have experienced delays, exceeded their budgets, or have not properly met their deliverables. By implementing the PMD Project, Acme Consulting can better leverage its limited resources by establishing program priorities, allocating resources in a more efficient manner, and providing proactive management oversight to help in identifying and mitigating risks before they adversely impact programs. The successful implementation of this project is expected to reduce Acme Consulting’s cost overruns and schedule delays by 30%.
+>The Project has been approved to plan, design, build, and implement a new tracking tool for Acme Consulting professionals to manage all current and future programs in its portfolio. The purpose of this project is to centralize Acme’s programs onto one common management platform in order to improve management, resource allocation, and prioritization of its various programs. As a small company, Acme Consulting has historically been challenged with limited resources for managing its various client programs. As a result, some programs have experienced delays, exceeded their budgets, or have not properly met their deliverables. By implementing the PMD Project, Acme Consulting can better leverage its limited resources by establishing program priorities, allocating resources in a more efficient manner, and providing proactive management oversight to help in identifying and mitigating risks before they adversely impact programs. The successful implementation of this project is expected to reduce Acme Consulting’s cost overruns and schedule delays by 30%.
 
 ### Scope Description
     
