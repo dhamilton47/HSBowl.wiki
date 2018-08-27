@@ -132,11 +132,7 @@ The estimated costs for this project are included in the table below. As the pro
 ``
 ### Cost Benefit Analysis
 
->The project cost benefit analysis is a measure of a project’s costs vs. its benefits to determine a course of action most beneficial to an organization in terms of cost. Projects are undertaken to provide some benefit to an organization assuming the project is completed successfully. If there is no benefit provided by a project, then it will not be approved. However, there must be a quantitative way to measure the benefit provided by the project. This section must provide this quantitative analysis and ensure all stakeholders understand why the project has been approved as well as the benefits.
-
-``
-A cost benefit analysis has been performed for the PMD Project. The successful completion of this project will provide significant benefits to Acme Consulting. It is imperative that all stakeholders understand these benefits as well as the importance of the successful completion of this project. The table below shows a net benefit of 5,000 over one year after successful completion of the PMD Project. This is a total benefit of 42,000 if no project is done and schedule delays, cost overruns, and poor resource allocation continue.
-``
+A cost benefit analysis has been performed for the Project. The successful completion of this project will provide significant benefits to my education as a programmer.
 
 <table class="template">
   <tr>
@@ -155,44 +151,44 @@ A cost benefit analysis has been performed for the PMD Project. The successful c
   </tr>
   <tr>
     <td>Internal</td>
-    <td>$165,000</td>
-    <td>$14,000</td>
-    <td>$151,000</td>
-    <td>+/- $4,000</td>
+    <td>$0</td>
+    <td>$0</td>
+    <td>$0</td>
+    <td>+/- $0</td>
   </tr>
   <tr>
     <td>External</td>
-    <td>$0</td>
-    <td>$0</td>
-    <td>$0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>Software</td>
-    <td>$0</td>
-    <td>$0</td>
-    <td>$0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>Hardware</td>
-    <td>$0</td>
-    <td>$0</td>
-    <td>$0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>Other</td>
-    <td>$7,000</td>
-    <td>$0</td>
-    <td>$7,000</td>
-    <td>+/- $500</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>+/- 0</td>
   </tr>
   <tr>
     <td>Total</td>
-    <td>$172,000</td>
-    <td>$14,000</td>
-    <td>$158,000</td>
+    <td>$0</td>
+    <td>$0</td>
+    <td>$0</td>
     <td></td>
   </tr>
 </table>
@@ -208,25 +204,25 @@ A cost benefit analysis has been performed for the PMD Project. The successful c
     <td></td>
     <td></td>
   </tr>
-  <tr>
+  <tr style="text-align: right;">
     <td>Recurring Cost</td>
-    <td>$0</td>
-    <td>$0</td>
+    <td style="text-align: right;">$0</td>
+    <td style="text-align: right;">$0</td>
   </tr>
   <tr>
     <td>Non-Recurring Cost</td>
-    <td>$172,000</td>
-    <td>$0</td>
+    <td style="text-align: right;"> 0</td>
+    <td style="text-align: right;"> &#8195;0</td>
   </tr>
   <tr>
     <td>Capital Costs</td>
-    <td>$0</td>
-    <td>$0</td>
+    <td style="text-align: right;">0</td>
+    <td style="text-align: right;">&#8196;0</td>
   </tr>
   <tr>
     <td><strong>Total Cost of PMD Project</strong></td>
-    <td><strong>$172,000</strong></td>
-    <td><strong>$0</strong></td>
+    <td style="text-align: right;"><strong>0</strong></td>
+    <td style="text-align: right;"><strong>0</strong></td>
   </tr>
   <tr>
     <td></td>
@@ -240,23 +236,23 @@ A cost benefit analysis has been performed for the PMD Project. The successful c
   </tr>
   <tr>
     <td>Reduce Delays by 30%</td>
-    <td>$15,000</td>
-    <td>-$15,000</td>
+    <td style="text-align: right;">0</td>
+    <td style="text-align: right;">0</td>
   </tr>
   <tr>
     <td>Reduce Overruns by 30%</td>
-    <td>$170,000</td>
-    <td>-$170,000</td>
+    <td style="text-align: right;">0</td>
+    <td style="text-align: right;">0</td>
   </tr>
   <tr>
     <td>Improve Resource Allocation</td>
-    <td>$22,000</td>
-    <td>-$22,000</td>
+    <td style="text-align: right;">0</td>
+    <td style="text-align: right;">0</td>
   </tr>
   <tr>
-    <td><strong>Total Benefits of PMD Project</strong></td>
-    <td><strong>$207,000</strong></td>
-    <td><strong>-$207,000</strong></td>
+    <td><strong>Total Benefits of Project</strong></td>
+    <td style="text-align: right;"><strong>0</strong></td>
+    <td style="text-align: right;"><strong>0</strong></td>
   </tr>
   <tr>
     <td></td>
@@ -264,9 +260,9 @@ A cost benefit analysis has been performed for the PMD Project. The successful c
     <td></td>
   </tr>
   <tr>
-    <td><strong>Net Benefits of PMD Project</strong></td>
-    <td><strong>$35,000</strong></td>
-    <td><strong>-$207,000</strong></td>
+    <td><strong>Net Benefits of Project</strong></td>
+    <td style="text-align: right;"><strong>$0</strong></td>
+    <td style="text-align: right;"><strong>$0</strong></td>
   </tr>
 </table>
 
