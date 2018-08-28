@@ -28,10 +28,6 @@ The Project has been approved to plan, design, build, and implement a web-based 
 * To standardize match reporting.
 * To validate match results.
 
-``
-As a small company, Acme Consulting has historically been challenged with limited resources for managing its various client programs. As a result, some programs have experienced delays, exceeded their budgets, or have not properly met their deliverables. By implementing the PMD Project, Acme Consulting can better leverage its limited resources by establishing program priorities, allocating resources in a more efficient manner, and providing proactive management oversight to help in identifying and mitigating risks before they adversely impact programs. The successful implementation of this project is expected to reduce Acme Consulting’s cost overruns and schedule delays by 30%.
-``
-
 ### Scope Description
     
 >The Scope Description should include all known characteristics of the project’s product or service. It is important to note that as the project moves further along in its lifecycle, this scope description will become more defined. All details may not be known at the onset of the project and this may be progressively elaborated as the project moves forward. This section is key as it serves as a primary reference for project planning and execution later in the lifecycle. This section should contain descriptions of what is included in the product or service as well as the desired outcome of the project.
