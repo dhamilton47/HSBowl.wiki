@@ -32,7 +32,9 @@ The Project has been approved to plan, design, build, and implement a web-based 
     
 >The Scope Description should include all known characteristics of the project’s product or service. It is important to note that as the project moves further along in its lifecycle, this scope description will become more defined. All details may not be known at the onset of the project and this may be progressively elaborated as the project moves forward. This section is key as it serves as a primary reference for project planning and execution later in the lifecycle. This section should contain descriptions of what is included in the product or service as well as the desired outcome of the project.
 
-The scope of the Project is to plan, design, build, and implement a web-based application using the Laravel Framework to create a PHP, JavaScript and MYSQL Database tool on which on which anyone could administer a high school bowling program.
+The scope of the Project is to plan, design, build, and implement a web-based application using the Laravel Framework to create a PHP, JavaScript and MYSQL Database tool with which anyone could administer a high school bowling program.  There will be two access points: 
+- School administration
+- User administration.
 
 ``
 Various access and permissions will be granted to the appropriate personnel in order to update, manage, and view programs. Each program will incorporate a virtual dashboard with key metrics in order to provide a consistent methodology on which to measure program health and status. Program dashboards will contain schedules, budget data, assigned resources, risks, and milestones for each program. The scope of this project includes all requirements gathering, planning, design, development, and implementation of the PMD tool.
