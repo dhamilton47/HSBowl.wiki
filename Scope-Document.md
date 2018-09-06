@@ -37,17 +37,12 @@ The scope of the Project is to plan, design, build, and implement a web-based ap
 
 ### High Level Project Requirements
 
->This section should describe the capabilities to be met by successful completion of the project. Depending on the size of the project, there may be very many or very few requirements. However, during the creation of the scope statement, it is important to capture, at least, the high level requirements as many detailed requirements may not yet be known.
+The Project has been proposed and developed to meet an opportunity to support bowling as a high school sport. In order to meet this purpose there are several requirements which must be met:
 
-``
-The PMD tool has been approved to meet a business need for Acme Consulting. In order to meet this business need there are several requirements which must be met as part of the successful execution of this project. The following high level requirements have been identified for the PMD Project:
-``
-
-* `Database platform with access granted to all employees`
-* `Accessible from office or remotely`
-* `Program template tool to ensure all program dashboards are consistent`
-* `Ability to maintain tool internally without contract support`
-
+* A company or organization willing to advertise, sponsor or operate the product.
+* Server-side database platform support, maintenance and monitoring.
+* Accessible from the web.
+* Limited technical support to customize to different state high school organizations organizational structures.
 
 ### Project Boundaries
 
